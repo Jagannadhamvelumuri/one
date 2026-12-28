@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2">
-<title>NexusShop — Good things. Great finds.</title>
-<meta name="description" content="Discover thoughtful everyday essentials, accessories, tech and home finds at NexusShop.">
+<title>NexusShop — The Art of Everyday</title>
+<meta name="description" content="A considered collection of everyday essentials, accessories, tech and home finds at NexusShop.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -208,6 +208,133 @@ html[data-theme="dark"] .benefit{background:#1a241e}
 }
 @media(max-width:390px){.hero-actions{gap:12px}.hero-secondary{font-size:10px}.benefits{grid-template-columns:repeat(2,1fr)}}
 
+
+/* NEXUSSHOP — second visual direction: midnight atelier */
+:root{--ink:#f5f0e6;--muted:#b0aa9d;--paper:#111713;--line:#303a32;--brand:#d7ad69;--brand2:#bd8d49;--shadow:0 22px 65px #0007;--max:1320px;color-scheme:dark}
+html{background:#111713}
+body{background:#111713;color:#f5f0e6;font-family:"DM Sans",sans-serif}
+.container{width:min(var(--max),calc(100% - 72px))}
+.announcement{background:#d7ad69;color:#171a16;font-weight:800;letter-spacing:.16em;padding:11px 16px}
+.announcement b{color:#171a16}
+header{background:#111713ed;border-bottom:1px solid #ffffff14}
+.header{height:88px}
+.brand{font:800 25px Manrope,sans-serif;letter-spacing:-1.5px}
+.brand i{background:#d7ad69;color:#171a16;border-radius:50%;width:40px;height:40px}
+.brand em{color:#d7ad69}
+nav{color:#c6c2b8;gap:32px}
+nav a:hover,.link{color:#e3bd7b}
+.search,.icon-btn{background:#1b241e;border-color:#364137;color:#f5f0e6;border-radius:14px}
+.search input{color:#f5f0e6}
+.search input::placeholder{color:#9a9f96}
+.icon-btn:hover{background:#d7ad69;color:#171a16}
+.hero{padding:30px 0 12px}
+.hero-panel{min-height:610px;border-radius:8px;background:#17221b;box-shadow:0 28px 80px #0008}
+.hero-panel:before{background:linear-gradient(90deg,#101913f5 0%,#101913d9 38%,#10191350 75%,#10191315 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=2000&q=90") center 42%/cover}
+.hero-copy{max-width:760px;padding:82px 7%}
+.eyebrow{border:1px solid #d7ad6970;background:#d7ad6918;color:#e8c98f;border-radius:2px;letter-spacing:.2em;padding:10px 14px}
+.hero h1{font:700 clamp(54px,7vw,88px)/.99 Georgia,serif;letter-spacing:-3.5px;margin:25px 0 20px}
+.hero h1 span{color:#e2bb78}
+.hero p{font-size:14px;max-width:455px;color:#dedbd1;line-height:1.9}
+.btn{border-radius:3px;letter-spacing:.08em;text-transform:uppercase;font-size:10px;padding:15px 22px}
+.primary{background:#d7ad69;color:#171a16}
+.primary:hover{background:#f0cc91}
+.hero-secondary{color:#f5f0e6}
+.hero-note{color:#c9c5b9}
+.benefits{padding:22px 0 32px}
+.benefit{border-color:#303a32;padding:15px 18px}
+.benefit i{background:#202b23;color:#d7ad69;border:1px solid #354238;border-radius:50%;width:43px;height:43px}
+.benefit strong{color:#f5f0e6;font-size:11px;letter-spacing:.03em}
+.benefit small{color:#a9afa5}
+.section{padding:58px 0}
+.kicker{color:#d7ad69;letter-spacing:.2em}
+.section h2{font:700 clamp(30px,3.6vw,43px)/1.12 Georgia,serif;letter-spacing:-.8px;color:#f5f0e6}
+.sub{color:#a9afa5;font-size:12px}
+.link{font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.category{background:#18211b;border:1px solid #303a32;border-radius:4px;color:#f5f0e6;padding:23px 12px}
+.category:hover{border-color:#d7ad69;box-shadow:0 16px 35px #0005}
+.category i{background:#253127;color:#d7ad69;border-radius:50%;width:56px;height:56px}
+.category strong{color:#f5f0e6;letter-spacing:.03em}
+.category small{color:#a9afa5}
+.filter,.sort{background:#1a241d;color:#d8d8ce;border-color:#354137;border-radius:3px}
+.filter.active,.filter:hover{background:#d7ad69;color:#171a16;border-color:#d7ad69}
+.product{background:#18211b;border:1px solid #303a32;border-radius:4px}
+.product:hover{border-color:#8c7049;box-shadow:0 22px 50px #0007}
+.photo{background:#202a23}
+.tag{background:#e9dfcb;color:#22271f;border-radius:2px;letter-spacing:.08em}
+.tag.sale{background:#d7ad69;color:#171a16}
+.wish{background:#111713e8;color:#eee;border:1px solid #ffffff20}
+.wish.on{color:#e4b96e}
+.info{padding:16px}
+.cat{color:#b9a77e;letter-spacing:.16em}
+.name{color:#f5f0e6;font-size:12px;letter-spacing:.01em}
+.rating{color:#d7ad69}
+.rating span,.old{color:#9da69b}
+.price{color:#f5f0e6;font-size:17px}
+.add{background:transparent;border:1px solid #59634f;color:#e9e4d8;border-radius:3px;letter-spacing:.12em;text-transform:uppercase}
+.add:hover{background:#d7ad69;border-color:#d7ad69;color:#171a16}
+.editorial-card{border-radius:4px}
+.editorial-card:after{background:linear-gradient(0deg,#0c130fe8,transparent 75%)}
+.editorial-copy small{color:#e5c17f;letter-spacing:.2em}
+.editorial-copy h3{font:700 30px Georgia,serif}
+.deal{background:#202c23;border:1px solid #39463a;border-radius:4px}
+.deal-copy h2{font:700 clamp(32px,4.3vw,48px)/1.05 Georgia,serif;color:#f5f0e6}
+.deal-copy p{color:#c0c7bc;line-height:1.8}
+.deal-price{color:#f5f0e6}
+.deal-price del{color:#aab1a6}
+.time{background:#111913;color:#f5f0e6;border:1px solid #39463a;border-radius:3px}
+.time small{color:#a9afa5}
+.review{background:#18211b;border:1px solid #303a32;border-radius:4px}
+.review blockquote{color:#c9cec5;line-height:1.9}
+.person{color:#f5f0e6}
+.person small{color:#a9afa5}
+.newsletter{background:#202b23;border:1px solid #3a463b;border-radius:4px}
+.newsletter h2{font:700 32px Georgia,serif}
+.newsletter p{color:#c0c7bc}
+.newsletter input{background:#111913;border:1px solid #495548;border-radius:3px;color:#f5f0e6}
+footer{background:#111713}
+.footer-col b{color:#f5f0e6;letter-spacing:.1em;text-transform:uppercase}
+.footer-col a,.footer-about p{color:#a9afa5}
+.footer-col a:hover{color:#d7ad69}
+.footer-bottom{border-color:#303a32;color:#9ca69a}
+.toast{background:#d7ad69;color:#171a16;border-radius:3px}
+.empty{background:#18211b;border-color:#4b574a;color:#b7c0b4}
+html[data-theme="light"]{color-scheme:light;--ink:#20271f;--muted:#777d87;--paper:#f5f5ef;--line:#e4e8df;--brand:#bd8548;--brand2:#a96f36;--shadow:0 18px 50px #17231f12}
+html[data-theme="light"] body{background:#f5f5ef;color:#20271f}
+html[data-theme="light"] header{background:#f5f5efed;border-color:#e4e8df}
+html[data-theme="light"] nav{color:#536159}
+html[data-theme="light"] .search,html[data-theme="light"] .icon-btn,html[data-theme="light"] .category,html[data-theme="light"] .product,html[data-theme="light"] .review,html[data-theme="light"] .filter,html[data-theme="light"] .sort{background:#fff;color:#20271f;border-color:#e4e8df}
+html[data-theme="light"] .search input{color:#20271f}
+html[data-theme="light"] .benefit strong,html[data-theme="light"] .section h2,html[data-theme="light"] .category strong,html[data-theme="light"] .name,html[data-theme="light"] .price,html[data-theme="light"] .person{color:#20271f}
+html[data-theme="light"] .benefit small,html[data-theme="light"] .sub,html[data-theme="light"] .category small,html[data-theme="light"] .review blockquote{color:#777d87}
+html[data-theme="light"] .benefit i,html[data-theme="light"] .category i{background:#f7eee2;color:#a96f36}
+html[data-theme="light"] .add{color:#20271f;border-color:#d7d9d1}
+html[data-theme="light"] .deal{background:#e9eee7}
+html[data-theme="light"] .deal-copy h2,html[data-theme="light"] .deal-price{color:#20271f}
+html[data-theme="light"] .deal-copy p{color:#646d67}
+html[data-theme="light"] .review{background:#fff}
+html[data-theme="light"] .newsletter{background:#202b23}
+html[data-theme="light"] .footer-col b{color:#20271f}
+html[data-theme="light"] .footer-col a,html[data-theme="light"] .footer-about p{color:#777d87}
+html[data-theme="light"] .footer-bottom{border-color:#e4e8df;color:#92979d}
+html[data-theme="light"] .empty{background:#fff;color:#777d87}
+html[data-theme="light"] .icon-btn:hover{background:#d7ad69;color:#171a16}
+@media(max-width:720px){
+.container{width:calc(100% - 32px)}
+.header{height:70px}
+.hero{padding-top:18px}
+.hero-panel{min-height:520px;border-radius:5px}
+.hero-panel:before{background:linear-gradient(90deg,#101913ed,#1019138c),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1100&q=88") center/cover}
+.hero-copy{padding:45px 25px}
+.hero h1{font-size:clamp(47px,12vw,68px);letter-spacing:-2px}
+.section{padding:38px 0}
+.category{padding:16px 5px}
+.product{border-radius:3px}
+.info{padding:10px}
+.deal{border-radius:4px}
+.newsletter{border-radius:4px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
 </style>
 </head>
 <body>
@@ -219,12 +346,12 @@ html[data-theme="dark"] .benefit{background:#1a241e}
 <div class="tools"><label class="search" aria-label="Search products"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" type="search" placeholder="Find your favourite"></label><button class="icon-btn" id="themeToggle" aria-label="Switch to dark theme" title="Switch theme"><i class="fa-solid fa-moon"></i></button><button class="icon-btn" id="wishlistTop" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></button><button class="icon-btn" id="cartButton" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping"></i><span class="count" id="cartCount">0</span></button></div>
 </div><nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation"><a href="#top">Home</a><a href="#categories">Categories</a><a href="#products">Shop</a><a href="#story">Our edit</a><a href="#reviews">Reviews</a></nav></header>
 <main id="top">
-<section class="hero"><div class="container"><div class="hero-panel"><div class="hero-copy"><span class="eyebrow"><i class="fa-solid fa-sparkles"></i> THE NEXUS EDIT · NEW SEASON</span><h1>Good things.<br><span>Great finds.</span></h1><p>Discover thoughtful everyday essentials, standout accessories and clever little upgrades. A better kind of shopping starts here.</p><div class="hero-actions"><a class="btn primary" href="#products">Explore the collection <i class="fa-solid fa-arrow-right"></i></a><a class="hero-secondary" href="#story">Discover our edit <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div><div class="hero-note"><span class="hero-avatars"><i class="fa-solid fa-user"></i><i class="fa-solid fa-user"></i><i class="fa-solid fa-user"></i></span> <strong>12,000+</strong> happy discoveries and counting</div></div></div></div></section>
+<section class="hero"><div class="container"><div class="hero-panel"><div class="hero-copy"><span class="eyebrow"><i class="fa-solid fa-sparkles"></i> CURATED FINDS · CONSIDERED LIVING</span><h1>The art of<br><span>everyday living.</span></h1><p>A considered collection of modern essentials, timeless accessories and clever details. Find pieces that make the everyday feel exceptional.</p><div class="hero-actions"><a class="btn primary" href="#products">Explore the collection <i class="fa-solid fa-arrow-right"></i></a><a class="hero-secondary" href="#story">Discover our edit <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div><div class="hero-note"><span class="hero-avatars"><i class="fa-solid fa-user"></i><i class="fa-solid fa-user"></i><i class="fa-solid fa-user"></i></span> <strong>12,000+</strong> happy discoveries and counting</div></div></div></div></section>
 <div class="container benefits"><div class="benefit"><i class="fa-solid fa-truck-fast"></i><div><strong>Free delivery</strong><small>On orders over $50</small></div></div><div class="benefit"><i class="fa-solid fa-arrow-rotate-left"></i><div><strong>Easy returns</strong><small>30-day return window</small></div></div><div class="benefit"><i class="fa-solid fa-shield-heart"></i><div><strong>Secure checkout</strong><small>Your details stay safe</small></div></div><div class="benefit"><i class="fa-solid fa-headset"></i><div><strong>Here to help</strong><small>Friendly customer care</small></div></div></div>
 <section class="section" id="categories"><div class="container"><div class="section-head"><div><span class="kicker">A WORLD OF GOOD FINDS</span><h2>Shop by category</h2><p class="sub">A little inspiration for whatever you're into.</p></div><a class="link" href="#products">Explore all →</a></div><div class="categories" id="categoryGrid"></div></div></section>
 <section class="section" id="products"><div class="container"><div class="section-head"><div><span class="kicker">PICKED FOR YOU</span><h2>The latest & greatest</h2><p class="sub">Good design, great quality, and pieces you'll reach for again.</p></div><a class="link" href="#products" id="clearFilters">See everything →</a></div><div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="All">All finds</button><button class="filter" data-filter="Fashion">Fashion</button><button class="filter" data-filter="Tech">Tech</button><button class="filter" data-filter="Accessories">Accessories</button><button class="filter" data-filter="Home">Home</button></div><select class="sort" id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></div><div class="products" id="productGrid" aria-live="polite"></div></div></section>
-<section class="section" id="story"><div class="container"><div class="section-head"><div><span class="kicker">A LITTLE INSPIRATION</span><h2>Make room for good things.</h2><p class="sub">Considered collections for every corner of your life.</p></div></div><div class="editorial"><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Curated fashion collection" loading="lazy"><div class="editorial-copy"><small>WEAR IT WELL</small><h3>Everyday, elevated.</h3><span>Discover the edit →</span></div></a><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85" alt="Beautiful home details" loading="lazy"><div class="editorial-copy"><small>LIVE BEAUTIFULLY</small><h3>Details make a home.</h3><span>Find your little luxuries →</span></div></a></div></div></section>
-<section class="section" id="deals"><div class="container"><div class="deal"><div class="deal-copy"><span class="kicker">THE CAN'T-MISS MOMENT</span><h2>A little tech.<br>A lot of magic.</h2><p>Powerful performance meets beautifully simple design. Make this week's standout find yours.</p><div class="deal-price">$999 <del>$1,199</del></div><div class="timer"><div class="time"><b id="hours">23</b><small>Hours</small></div><div class="time"><b id="minutes">59</b><small>Mins</small></div><div class="time"><b id="seconds">59</b><small>Secs</small></div></div><button class="btn primary" id="dealButton">Add the deal to bag →</button></div><div class="deal-photo"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1100&q=85" alt="Premium laptop on a desk" loading="lazy"></div></div></div></section>
+<section class="section" id="story"><div class="container"><div class="section-head"><div><span class="kicker">A LITTLE INSPIRATION</span><h2>Considered living, every day.</h2><p class="sub">Considered collections for every corner of your life.</p></div></div><div class="editorial"><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Curated fashion collection" loading="lazy"><div class="editorial-copy"><small>WEAR IT WELL</small><h3>Everyday, elevated.</h3><span>Discover the edit →</span></div></a><a class="editorial-card" href="#products"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85" alt="Beautiful home details" loading="lazy"><div class="editorial-copy"><small>LIVE BEAUTIFULLY</small><h3>Details make a home.</h3><span>Find your little luxuries →</span></div></a></div></div></section>
+<section class="section" id="deals"><div class="container"><div class="deal"><div class="deal-copy"><span class="kicker">THE CAN'T-MISS MOMENT</span><h2>Technology,<br>beautifully done.</h2><p>Powerful performance meets beautifully simple design. Make this week's standout find yours.</p><div class="deal-price">$999 <del>$1,199</del></div><div class="timer"><div class="time"><b id="hours">23</b><small>Hours</small></div><div class="time"><b id="minutes">59</b><small>Mins</small></div><div class="time"><b id="seconds">59</b><small>Secs</small></div></div><button class="btn primary" id="dealButton">Add the deal to bag →</button></div><div class="deal-photo"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1100&q=85" alt="Premium laptop on a desk" loading="lazy"></div></div></div></section>
 <section class="section" id="reviews"><div class="container"><div class="section-head"><div><span class="kicker">KIND WORDS</span><h2>Good things get shared.</h2><p class="sub">A few notes from the NexusShop community.</p></div></div><div class="reviews"><article class="review"><div class="stars">★★★★★</div><blockquote>“Beautifully curated products and a really smooth shopping experience. My new favourite place to browse.”</blockquote><div class="person">Olivia Bennett<small>Verified customer</small></div></article><article class="review"><div class="stars">★★★★★</div><blockquote>“The quality exceeded my expectations. Everything arrived quickly and felt thoughtfully packaged.”</blockquote><div class="person">James Wilson<small>Verified customer</small></div></article><article class="review"><div class="stars">★★★★★</div><blockquote>“Easy to find what I needed, lovely design, and genuinely helpful service. I'll definitely be back.”</blockquote><div class="person">Sophia Carter<small>Verified customer</small></div></article></div></div></section>
 <section class="section"><div class="container"><div class="newsletter"><div><span class="kicker">A GOOD EMAIL, OCCASIONALLY</span><h2> Stay connected .</h2><p>Fresh finds, thoughtful ideas and 10% off your first order.</p></div><div><form id="newsletterForm"><input id="newsletterEmail" type="email" placeholder="Your email address" aria-label="Your email address" required><button class="btn primary" type="submit">Count me in →</button></form><div class="message" id="newsletterMessage" role="status"></div></div></div></div></section>
 </main>
