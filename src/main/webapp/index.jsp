@@ -422,6 +422,113 @@ html[data-theme="dark"] .cart-head h2{color:#f4efff}
  .editorial-card:nth-child(2){border:2px solid #ffc3d4}
 }
 
+
+/* Colorful storefront refresh — layered over the existing accessible layout */
+:root{
+ --ink:#20203a;--muted:#73748b;--paper:#fbf9ff;--line:#ebe6f5;
+ --brand:#7655e8;--brand2:#5c3bd0;--shadow:0 18px 48px #40307818;
+ --violet:#7655e8;--pink:#ef5da8;--orange:#ff9b54;--blue:#4d9df5;--mint:#35c9ad;--yellow:#f5c94e;
+}
+body{background:radial-gradient(ellipse at 8% 12%,#f0eaff 0,transparent 28%),radial-gradient(ellipse at 92% 36%,#fff0f5 0,transparent 24%),var(--paper);color:var(--ink)}
+.announcement{background:linear-gradient(90deg,#4d35b8,#8054e8 48%,#d64b9b);letter-spacing:.13em}
+.announcement b{color:#ffe18b}
+header{background:#fbf9ffeF;border-bottom-color:#7655e826}
+.brand i{background:linear-gradient(135deg,var(--violet),var(--pink));box-shadow:0 7px 16px #7655e83b}
+.brand em,nav a:hover,.link{color:var(--violet)}
+.search,.icon-btn{border-color:#e7def8;box-shadow:0 4px 14px #5b3c8d0a}
+.icon-btn:hover{background:linear-gradient(135deg,var(--violet),var(--pink));border-color:transparent;color:white}
+.count{background:linear-gradient(135deg,var(--pink),var(--orange))}
+.hero-panel{background:linear-gradient(120deg,#33226f,#7044c9 52%,#d64d9b);box-shadow:0 26px 70px #5a3ba52e}
+.hero-panel:before{background:linear-gradient(90deg,#21134feF 0%,#422477dc 42%,#7d3d9a78 74%,#d64d9b20 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1900&q=90") center 43%/cover}
+.eyebrow{color:#ffe18b;background:#ffffff14;border-color:#ffffff38}
+.hero h1 span{color:#ffbd79}
+.primary{background:linear-gradient(110deg,#7655e8,#e052a0 60%,#ff9659);box-shadow:0 9px 22px #8d4bdc45}
+.primary:hover{background:linear-gradient(110deg,#5b3acb,#ca3e8c 60%,#ed7c42)}
+.benefit i{background:linear-gradient(145deg,#eee8ff,#ffe8f2);color:#7655e8}
+.benefit:nth-child(2) i{background:linear-gradient(145deg,#e4f2ff,#e7eaff);color:#3989df}
+.benefit:nth-child(3) i{background:linear-gradient(145deg,#e2fbf4,#e9f8df);color:#19a987}
+.benefit:nth-child(4) i{background:linear-gradient(145deg,#fff2dc,#ffe8e0);color:#e9873f}
+.kicker{color:#8a55db}
+.categories{gap:15px}
+.category{border:1px solid #e9e1f7;background:linear-gradient(145deg,#fff,#fbf8ff);box-shadow:0 8px 22px #5b3c8d08}
+.category:nth-child(6n+1) i{background:linear-gradient(135deg,#eee8ff,#ddd0ff);color:#7250df}
+.category:nth-child(6n+2) i{background:linear-gradient(135deg,#e3f1ff,#cce6ff);color:#368cdd}
+.category:nth-child(6n+3) i{background:linear-gradient(135deg,#ffe8f2,#ffd4e6);color:#df5795}
+.category:nth-child(6n+4) i{background:linear-gradient(135deg,#e2fbf4,#c9f3e7);color:#18a987}
+.category:nth-child(6n+5) i{background:linear-gradient(135deg,#fff3dc,#ffe1b8);color:#d9872e}
+.category:nth-child(6n){background:linear-gradient(145deg,#fff,#fff8ed)}
+.category:hover{border-color:#b69af5;box-shadow:0 15px 30px #7655e81c}
+.section:nth-of-type(even){position:relative}
+.filter{border-color:#e8e0f5}
+.filter.active,.filter:hover{background:linear-gradient(110deg,#7655e8,#d64b9b);border-color:transparent;color:#fff}
+.sort{border-color:#e8e0f5}
+.product{border-color:#ece6f7;box-shadow:0 7px 22px #5b3c8d08}
+.product:hover{box-shadow:0 18px 38px #7655e822}
+.photo{background:linear-gradient(135deg,#f0eaff,#fff0f5)}
+.tag{background:#fff0c9;color:#82530a}
+.tag.sale{background:linear-gradient(110deg,#f05a9e,#ff9858);color:white}
+.wish{box-shadow:0 4px 12px #25163b18}
+.wish.on{color:#e34e9a}
+.add{background:linear-gradient(110deg,#f3efff,#fff0f6);border-color:#e8ddfb;color:#6546c5}
+.add:hover{background:linear-gradient(110deg,#7655e8,#d64b9b);border-color:transparent;color:white}
+.empty{background:linear-gradient(135deg,#f7f2ff,#fff4f8);border-color:#d9cafa}
+.editorial-card{box-shadow:0 14px 34px #3520521a}
+.editorial-card:after{background:linear-gradient(0deg,#251448d9 0%,#4e2b8c70 45%,transparent 100%)}
+.editorial-copy small{color:#ffd78a}
+.deal{background:linear-gradient(125deg,#e8e1ff 0%,#ffe4f1 54%,#fff0d9 100%);box-shadow:0 15px 38px #8e63bc1a}
+.deal-copy h2{color:#34205f}
+.deal-price{color:#7043c9}
+.time{background:#fff;box-shadow:0 5px 14px #7655e812}
+.time b{color:#7149d2}
+.review{border-color:#ece6f7;box-shadow:0 8px 22px #5b3c8d08}
+.stars,.rating{color:#eea52e}
+.newsletter{background:linear-gradient(115deg,#34206f 0%,#7144c8 52%,#d34b98 100%);box-shadow:0 20px 48px #643ba52b}
+.newsletter input{background:#ffffff18;border-color:#ffffff55}
+.newsletter input::placeholder{color:#eee2ff}
+.newsletter .primary{background:linear-gradient(110deg,#ffb65c,#ff7f8e);color:#38204e;box-shadow:none}
+.message{color:#b7ffe5}
+.footer-col a:hover{color:#8b62ed}
+.toast{background:linear-gradient(110deg,#34206f,#7655e8);box-shadow:0 12px 30px #43247b40}
+.cart-line .remove:hover{color:#e34e9a}
+.cart-empty i{color:#7655e8}
+@media(max-width:720px){
+ body{background:radial-gradient(ellipse at 8% 10%,#f0eaff 0,transparent 35%),var(--paper)}
+ .hero-panel{min-height:455px}
+ .hero-panel:before{background:linear-gradient(90deg,#21134feF,#422477bd 70%,#7d3d9a4d),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85") center/cover}
+ .category{box-shadow:0 5px 15px #5b3c8d0a}
+ .newsletter{background:linear-gradient(135deg,#34206f,#7655e8 58%,#d64b9b)}
+}
+html[data-theme="dark"] body{background:radial-gradient(ellipse at 8% 10%,#30244d 0,transparent 32%),radial-gradient(ellipse at 92% 36%,#3b203a 0,transparent 28%),#11151b}
+html[data-theme="dark"] header{background:#11151beF;border-bottom-color:#7655e844}
+html[data-theme="dark"] .brand i{background:linear-gradient(135deg,#8c72ff,#ed68ae);color:#fff}
+html[data-theme="dark"] .hero-panel{box-shadow:0 25px 65px #0006}
+html[data-theme="dark"] .hero-panel:before{background:linear-gradient(90deg,#170f35f2,#35205fd9 48%,#74366e72 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1900&q=90") center/cover}
+html[data-theme="dark"] .benefit i{background:#30264a;color:#c2aaff}
+html[data-theme="dark"] .benefit:nth-child(2) i{background:#1d344b;color:#80c4ff}
+html[data-theme="dark"] .benefit:nth-child(3) i{background:#183b36;color:#6be4c6}
+html[data-theme="dark"] .benefit:nth-child(4) i{background:#493323;color:#ffc17e}
+html[data-theme="dark"] .category,html[data-theme="dark"] .product,html[data-theme="dark"] .review,html[data-theme="dark"] .search,html[data-theme="dark"] .icon-btn,html[data-theme="dark"] .filter,html[data-theme="dark"] .sort{background:#1b222b;border-color:#383149}
+html[data-theme="dark"] .category:nth-child(6n){background:#1b222b}
+html[data-theme="dark"] .category i{background:#30264a;color:#c2aaff}
+html[data-theme="dark"] .category:nth-child(6n+2) i{background:#1d344b;color:#80c4ff}
+html[data-theme="dark"] .category:nth-child(6n+3) i{background:#48263b;color:#ff91c2}
+html[data-theme="dark"] .category:nth-child(6n+4) i{background:#183b36;color:#6be4c6}
+html[data-theme="dark"] .category:nth-child(6n+5) i{background:#493323;color:#ffc17e}
+html[data-theme="dark"] .filter.active,html[data-theme="dark"] .filter:hover{background:linear-gradient(110deg,#8c72ff,#ed68ae);color:#171321}
+html[data-theme="dark"] .photo{background:#252c35}
+html[data-theme="dark"] .tag{background:#4a3b26;color:#ffdc9b}
+html[data-theme="dark"] .tag.sale{background:linear-gradient(110deg,#e75b9e,#f58a50);color:#fff}
+html[data-theme="dark"] .add{background:#2c263e;border-color:#494064;color:#e9ddff}
+html[data-theme="dark"] .add:hover{background:linear-gradient(110deg,#8c72ff,#ed68ae);color:#171321}
+html[data-theme="dark"] .empty{background:#1b222b;border-color:#494064}
+html[data-theme="dark"] .deal{background:linear-gradient(125deg,#33264f,#4a2947 58%,#493523)}
+html[data-theme="dark"] .deal-copy h2,html[data-theme="dark"] .deal-price,html[data-theme="dark"] .time b{color:#f2eaff}
+html[data-theme="dark"] .time{background:#272d39}
+html[data-theme="dark"] .newsletter{background:linear-gradient(115deg,#25174e,#56359a 52%,#96396e)}
+html[data-theme="dark"] .newsletter .primary{background:linear-gradient(110deg,#ffc16e,#ff8ca4);color:#2d1c45}
+html[data-theme="dark"] .toast{background:linear-gradient(110deg,#8c72ff,#ed68ae);color:#171321}
+html[data-theme="dark"] .cart-empty i{color:#b39aff}
+
 </style>
 </head>
 <body>
