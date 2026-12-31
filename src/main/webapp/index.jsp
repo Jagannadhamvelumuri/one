@@ -32,7 +32,7 @@ footer{padding:42px 0 22px}.footer-grid{display:grid;grid-template-columns:2fr 1
 </style>
 </head>
 <body>
-<div class="announcement"><i class="fa-solid fa-gift"></i> FIRST ORDER SPECIAL — <span>GET 50% OFF</span> YOUR FIRST ORDER</div>
+<div class="announcement"><i class="fa-solid fa-gift"></i> FIRST ORDER SPECIAL — <span>GET 90% OFF</span> YOUR FIRST ORDER</div>
 <header><div class="wrap header">
 <a class="brand" href="#top"><span class="brand-mark"><i class="fa-solid fa-sparkles"></i></span><span>Nexus<em>Shop.</em></span></a>
 <nav aria-label="Main navigation"><a href="#categories">Categories</a><a href="#products">Shop all</a><a href="#edit">The edit</a><a href="#deals">Offers</a><a href="#reviews">Our people</a></nav>
@@ -45,7 +45,7 @@ footer{padding:42px 0 22px}.footer-grid{display:grid;grid-template-columns:2fr 1
 <main id="top">
 <section class="hero"><div class="wrap"><div class="hero-shell"><div class="hero-orb"></div><div class="hero-copy">
 <span class="pill"><i class="fa-solid fa-wand-magic-sparkles"></i> A fresh take on everyday</span>
-<div class="first-order-offer" role="note" aria-label="50 percent off your first order"><span class="offer-kicker">WELCOME OFFER</span><strong>50% OFF</strong><span class="offer-detail">YOUR FIRST ORDER</span><span class="offer-sparkle">✦</span></div>
+<div class="first-order-offer" role="note" aria-label="90 percent off your first order"><span class="offer-kicker">WELCOME OFFER</span><strong>90% OFF</strong><span class="offer-detail">YOUR FIRST ORDER</span><span class="offer-sparkle">✦</span></div>
 <h1>Good things.<br><span>Great finds.</span></h1>
 <p>Meet the little upgrades that make every day feel a bit more special. Thoughtful picks, feel-good prices and something new to love.</p>
 <div class="actions"><a class="btn btn-lime" href="#products">Explore the collection <i class="fa-solid fa-arrow-right"></i></a><a class="btn btn-ghost" href="#edit">Discover our edit</a></div>
